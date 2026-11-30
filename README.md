@@ -2,9 +2,9 @@
 
 [<img src="http://reactivex.io/assets/Rx_Logo_S.png" align="right" width="100">](http://reactivex.io/)
 
-> Useful resources for working with [RxJava](https://github.com/ReactiveX/RxJava) ⭐ 48,146 | 🐛 11 | 🌐 Java | 📅 2026-11-28
+> Useful resources for working with [RxJava](https://github.com/ReactiveX/RxJava) ⭐ 48,146 | 🐛 12 | 🌐 Java | 📅 2026-11-28
 
-*Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,472 | 🐛 103 | 📅 2026-09-02 list thing.*
+*Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,011 | 🐛 103 | 📅 2026-09-02 list thing.*
 
 ## Bindings
 
@@ -14,7 +14,7 @@
 * [SQLBrite](https://github.com/square/sqlbrite) ⚠️ Archived - A lightweight wrapper around SQLiteOpenHelper and ContentResolver which introduces reactive stream semantics to queries.
 * [ReactiveNetwork](https://github.com/pwittchen/ReactiveNetwork) ⭐ 2,520 | 🐛 38 | 🌐 Java | 📅 2025-01-06 - Android library listening network connection state and change of the WiFi signal strength with RxJava Observables.
 * [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation) ⭐ 2,092 | 🐛 33 | 🌐 Java | 📅 2024-07-18 - Small library that wraps Google Play Service API in brilliant RxJava Observables reducing boilerplate to minimum.
-* [rx-preferences](https://github.com/f2prateek/rx-preferences) ⭐ 1,518 | 🐛 19 | 🌐 Java | 📅 2023-05-24 - Reactive `SharedPreferences` for Android.
+* [rx-preferences](https://github.com/f2prateek/rx-preferences) ⭐ 1,517 | 🐛 19 | 🌐 Java | 📅 2023-05-24 - Reactive `SharedPreferences` for Android.
 * [rxjava-jdbc](https://github.com/davidmoten/rxjava-jdbc) ⭐ 801 | 🐛 32 | 🌐 Java | 📅 2026-11-13 - Efficient execution and functional composition of database calls using jdbc and RxJava Observables.
 * [RxPalette](https://github.com/hzsweers/RxPalette) ⭐ 197 | 🐛 1 | 🌐 Java | 📅 2016-11-11 - RxJava bindings for the Palette library on Android.
 * [ReactiveSensors](https://github.com/pwittchen/ReactiveSensors) ⭐ 165 | 🐛 1 | 🌐 Java | 📅 2023-03-04 - Android library monitoring hardware sensors with RxJava Observables.
@@ -24,7 +24,7 @@
 
 ## Utilities
 
-* [RxRelay](https://github.com/JakeWharton/RxRelay) ⭐ 2,452 | 🐛 1 | 🌐 Java | 📅 2026-11-27 - RxJava types that are both an Observable and an Action1.
+* [RxRelay](https://github.com/JakeWharton/RxRelay) ⭐ 2,451 | 🐛 1 | 🌐 Java | 📅 2026-11-27 - RxJava types that are both an Observable and an Action1.
 * [Frodo](https://github.com/android10/frodo) ⭐ 1,459 | 🐛 16 | 🌐 Java | 📅 2018-08-30 - Android Library for Logging RxJava Observables and Subscribers.
 * [RxReplayingShare](https://github.com/JakeWharton/RxReplayingShare) ⭐ 617 | 🐛 4 | 🌐 Java | 📅 2026-11-27 - An RxJava transformer which combines replay(1), publish(), and refCount() operators.
 * [rxjava-extras](https://github.com/davidmoten/rxjava-extras) ⭐ 270 | 🐛 14 | 🌐 Java | 📅 2026-11-13 - Utilities for use with RxJava.
@@ -68,7 +68,7 @@
 * [StackOverflow](http://stackoverflow.com/search?q=rx-java)
 * [`@RxJava` on Twitter](http://twitter.com/RxJava)
 * [`ReactiveX/RxJava` on Gitter](https://gitter.im/ReactiveX/RxJava)
-* [GitHub Issues](https://github.com/ReactiveX/RxJava/issues) ⭐ 48,146 | 🐛 11 | 🌐 Java | 📅 2026-11-28
+* [GitHub Issues](https://github.com/ReactiveX/RxJava/issues) ⭐ 48,146 | 🐛 12 | 🌐 Java | 📅 2026-11-28
 
 ## License
 
@@ -78,4 +78,4 @@ To the extent possible under law, [Jokubas Dargis](http://jokubasdargis.net/) ha
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
