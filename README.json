@@ -40,7 +40,7 @@
             "open_issues": 100,
             "owner": "tbruyelle",
             "repo": "RxPermissions",
-            "stars": 10377,
+            "stars": 10376,
             "topics": [
               "android",
               "android-permissions",
@@ -65,7 +65,7 @@
             "open_issues": 42,
             "owner": "JakeWharton",
             "repo": "RxBinding",
-            "stars": 9556,
+            "stars": 9555,
             "topics": []
           },
           "first_seen": "2026-08-28T05:18:13.050Z"
@@ -748,7 +748,7 @@
             "open_issues": 21,
             "owner": "Froussios",
             "repo": "Intro-To-RxJava",
-            "stars": 2028,
+            "stars": 2027,
             "topics": []
           },
           "first_seen": "2026-08-28T05:18:13.050Z"
@@ -758,7 +758,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:51:35.795Z",
+    "last_updated": "2026-12-02T16:43:20.818Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for working with RxJava",
